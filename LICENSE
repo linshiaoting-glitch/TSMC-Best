@@ -1,6 +1,7 @@
 MIT License
 
-Copyright (c) 2026 linshiaoting-glitch
+Copyright (c) 2025 SAM 503 ESG Analytics and Management
+Illinois Tech, Stuart School of Business
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +20,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+DATA NOTICE
+
+All ESG data included in this project (GHG emissions, energy consumption,
+employee metrics, board composition, and all related figures) is sourced
+exclusively from publicly available documents published by Taiwan Semiconductor
+Manufacturing Company (TSMC):
+
+  - TSMC 2024 Sustainability Report (assurance: DNV Business Assurance Co. Ltd.)
+  - TSMC 2023 Sustainability Report
+  - TSMC 2022 Sustainability Report
+  - TSMC 2024 Annual Report (SEC Form 20-F)
+  - TSMC 2024 Proxy Statement
+
+This project does not claim ownership of any TSMC data. All data is reproduced
+for academic and educational purposes only, consistent with fair use. Users are
+responsible for verifying all figures against TSMC's official publications
+before any non-academic use.
+
+Trademarks: TSMC, TSM, and related marks are trademarks of Taiwan
+Semiconductor Manufacturing Company, Ltd. This project is not affiliated with,
+endorsed by, or sponsored by TSMC.
+
+Reporting frameworks referenced (GHG Protocol, GRI, SASB, TCFD, SBTi) are
+the property of their respective organizations and are used here for
+educational reference only.
