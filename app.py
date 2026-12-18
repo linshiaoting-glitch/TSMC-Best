@@ -38,7 +38,7 @@ from flask import Flask, jsonify, send_file, render_template_string
 
 # ── import shared data & chart functions ──────────────────────────────
 sys.path.insert(0, os.path.dirname(__file__))
-from setup import (
+from esg_data import (
     YEARS, YEARS6,
     REVENUE, SCOPE1, SCOPE2, SCOPE3,
     ENERGY, ENERGY6, RENEW_PCT, RENEW6,

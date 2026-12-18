@@ -1,7 +1,7 @@
 # TSMC ESG Dashboard
 
 **SAM 503 ESG Analytics and Management**  
-Illinois Tech · Stuart School of Business · Spring 2025
+Illinois Tech · Stuart School of Business · Spring 2026
 
 ---
 
@@ -30,13 +30,22 @@ All figures sourced directly from official TSMC publications. Third-party assure
 
 ---
 
+## Run the Streamlit dashboard
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+To deploy on Streamlit Community Cloud, select this repository and set the main file to `streamlit_app.py`.
+
 ## Project structure
 
 ```
 tsmc_esg_project/
 ├── app.py               # Flask web app — HTML dashboard + JSON API + PNG chart routes
 ├── dashboard.py         # Static dashboard — 4x3 GridSpec figure -> PNG + PDF
-├── setup.py             # Shared data arrays, derived metrics, color palette, rcParams
+├── esg_data.py             # Shared data arrays, derived metrics, color palette, rcParams
 ├── kpi_cards.py         # draw_kpi_row() — FancyBboxPatch metric summary cards
 ├── ghg_chart.py         # plot_ghg_stacked() — Scope 1/2/3 stacked bar 2020-2024
 ├── energy_chart.py      # plot_energy() — dual y-axis: total GWh + renewable %
@@ -123,7 +132,7 @@ python target_bars.py       # -> target_bars.png
 
 | Module | Key function | Description |
 |--------|-------------|-------------|
-| `setup.py` | — | All TSMC 2020-2024 data arrays, derived metrics (TOTAL_GHG, INTENSITY, REV_IDX, GHG_IDX), color palette C{}, and matplotlib.rcParams defaults |
+| `esg_data.py` | — | All TSMC 2020-2024 data arrays, derived metrics (TOTAL_GHG, INTENSITY, REV_IDX, GHG_IDX), color palette C{}, and matplotlib.rcParams defaults |
 | `kpi_cards.py` | `draw_kpi_row(ax_list, labels, values, subtexts, colors)` | Renders a row of rounded metric summary cards using FancyBboxPatch |
 | `ghg_chart.py` | `plot_ghg_stacked(ax, show_title)` | Stacked bar chart with bar-top total annotations |
 | `energy_chart.py` | `plot_energy(ax, show_title)` | Filled area + dual y-axis; 2030 RE100 reference line |
@@ -296,7 +305,7 @@ Issues mapped from TSMC's TDDM (Dynamic and Double Materiality) analysis. 1,693 
 
 ## Color palette
 
-All chart colors defined in `setup.py` in the `C` dictionary. Consistent use across every module ensures visual coherence between static and web outputs.
+All chart colors defined in `esg_data.py` in the `C` dictionary. Consistent use across every module ensures visual coherence between static and web outputs.
 
 | Key | Hex | Used for |
 |-----|-----|---------|
@@ -324,7 +333,7 @@ All chart colors defined in `setup.py` in the `C` dictionary. Consistent use acr
 |------|--------|
 | Course | SAM 503 ESG Analytics and Management |
 | Institution | Illinois Tech, Stuart School of Business |
-| Term | Spring 2025 |
+| Term | Spring 2026 |
 | Labs | Lab 1 — ESG Data Quality Assessment · Lab 2 — Carbon Footprint Calculator |
 | Company analyzed | TSMC (Taiwan Semiconductor Manufacturing Co.) |
 | Ticker | TSM (NYSE) · 2330 (TWSE) |
